@@ -1,0 +1,12 @@
+name: "research-library-eval"
+category: "LEARNING/RESEARCH"
+status: "complete"
+version: "1.0.00"
+description: "Package Evaluation"
+
+context:
+  frequency: "⭐⭐⭐⭐ Regelmäßig"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Report"

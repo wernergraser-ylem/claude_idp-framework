@@ -1,0 +1,12 @@
+name: "dev-security-audit"
+category: "CODE DEVELOPMENT"
+status: "complete"
+version: "1.0.00"
+description: "Security Audit"
+
+context:
+  frequency: "⭐⭐⭐ Regelmäßig"
+
+auto_mode_default: "NEIN - Security kritisch!"
+
+output_type: "CODE + Report"

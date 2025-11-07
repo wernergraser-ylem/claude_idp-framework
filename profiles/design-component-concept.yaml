@@ -1,0 +1,13 @@
+name: "design-component-concept"
+category: "DESIGN/FRONTEND"
+status: "complete"
+version: "1.0.00"
+description: "UI Component Design"
+
+context:
+  frequency: "⭐⭐⭐ Regelmäßig"
+  owner: "Liv"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Design Specs + Vue"

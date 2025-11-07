@@ -1,0 +1,12 @@
+name: "doc-api-reference"
+category: "DOKUMENTATION"
+status: "complete"
+version: "1.0.00"
+description: "API Reference"
+
+context:
+  frequency: "⭐⭐⭐⭐ Jeder Endpoint!"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Markdown + OpenAPI"

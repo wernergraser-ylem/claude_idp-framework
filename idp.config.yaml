@@ -1,0 +1,54 @@
+# ============================================================================
+# IDP Framework - Master Configuration
+# LOCAL MAC VERSION
+# Version: 1.0.00
+# Created: 2025-11-07
+# Authors: Werner & Liv
+# ============================================================================
+
+project:
+  name: "VIA"
+  version: "1.0.00"
+  environment: "development"
+
+current_context:
+  project: "via"
+  profile: null
+  location: "local_mac"
+
+development:
+  local_path: "~/Projects/via"
+  editor: "phpStorm"
+  os: "macOS"
+
+database:
+  engine: "postgresql"
+  host: "${DB_HOST}"
+  port: "${DB_PORT}"
+  name: "${DB_NAME}"
+  user: "${DB_USER}"
+  password: "${DB_PASSWORD}"
+
+security:
+  require_authentication: true
+  csrf_protection: true
+  input_validation: true
+  tenant_isolation: true
+  gdpr_compliance: true
+
+naming:
+  database_tables: "snake_case"
+  javascript_variables: "camelCase"
+  files: "kebab-case"
+  components: "PascalCase"
+
+checkpoints:
+  enabled: true
+  default_set: "standard-15"
+
+profiles:
+  location: "./profiles"
+  total: 67
+  complete: 20
+  preview: 47
+

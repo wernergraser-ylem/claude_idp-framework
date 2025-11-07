@@ -1,0 +1,12 @@
+name: "strategy-feature-proposal"
+category: "STRATEGY/BUSINESS"
+status: "complete"
+version: "1.0.00"
+description: "Feature Proposal"
+
+context:
+  frequency: "⭐⭐⭐⭐ Regelmäßig"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Proposal Document"

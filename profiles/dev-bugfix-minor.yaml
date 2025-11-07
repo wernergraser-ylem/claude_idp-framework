@@ -1,0 +1,12 @@
+name: "dev-bugfix-minor"
+category: "CODE DEVELOPMENT"
+status: "complete"
+version: "1.0.00"
+description: "Normal Bug Fixing"
+
+context:
+  frequency: "⭐⭐⭐⭐ Häufig"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "CODE + Bash"

@@ -1,0 +1,12 @@
+name: "strategy-roadmap-planning"
+category: "STRATEGY/BUSINESS"
+status: "complete"
+version: "1.0.00"
+description: "Roadmap Planning"
+
+context:
+  frequency: "⭐⭐⭐ Quartalsweise"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Roadmap"

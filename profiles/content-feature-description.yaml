@@ -1,0 +1,12 @@
+name: "content-feature-description"
+category: "CONTENT/MARKETING"
+status: "complete"
+version: "1.0.00"
+description: "Feature Description"
+
+context:
+  frequency: "⭐⭐⭐⭐ Häufig"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Markdown"

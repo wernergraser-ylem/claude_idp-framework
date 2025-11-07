@@ -1,0 +1,33 @@
+name: "dev-bugfix-critical"
+category: "CODE DEVELOPMENT"
+status: "complete"
+version: "1.0.00"
+description: "Production Emergency"
+
+use_case: |
+  🚨 Production DOWN:
+  - Nachrichten gehen verloren
+  - API Error
+  - Security Issue
+
+when_to_use:
+  - "🚨 EMERGENCY"
+  - "Service Down NOW"
+
+context:
+  frequency: "⭐ Hoffentlich selten!"
+  urgency: "🚨 KRITISCH"
+
+active_checkpoints:
+  - problem-analysis
+  - minimal-change
+  - rollback-ready
+
+questions:
+  q1:
+    text: "Kritikalität?"
+    options: ["🚨 DOWN", "🔴 Hoch", "🟡 Mittel"]
+
+auto_mode_default: "NEIN"
+
+output_type: "Hotfix Command"

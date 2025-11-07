@@ -1,0 +1,12 @@
+name: "content-case-study"
+category: "CONTENT/MARKETING"
+status: "complete"
+version: "1.0.00"
+description: "Case Study"
+
+context:
+  frequency: "⭐⭐ Manchmal"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Markdown"

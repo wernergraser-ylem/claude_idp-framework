@@ -1,0 +1,13 @@
+name: "dev-test-unit"
+category: "CODE DEVELOPMENT"
+status: "complete"
+version: "1.0.00"
+description: "Unit Tests"
+
+context:
+  frequency: "⭐⭐⭐⭐ Häufig"
+  testing: "Jest"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "TEST-CODE"

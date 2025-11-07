@@ -1,0 +1,39 @@
+name: "dev-feature-database"
+category: "CODE DEVELOPMENT"
+status: "complete"
+version: "1.0.00"
+description: "Database Migrations"
+
+use_case: |
+  Neue DB-Strukturen:
+  - Tabellen anlegen
+  - Spalten hinzufügen
+  - Indexes
+  - Foreign Keys
+
+when_to_use:
+  - "Neue DB-Tabelle"
+  - "Schema ändern"
+
+context:
+  database: "postgresql"
+  frequency: "⭐⭐⭐ Regelmäßig"
+  owner: "Werner"
+
+active_checkpoints:
+  - database-syntax
+  - rollback-strategy
+  - backup-mandatory
+  - tenant-isolation
+
+questions:
+  q1:
+    text: "Neue Tabelle oder Schema?"
+    options: ["Neu", "Schema-Änderung", "Mehrere", "Keine"]
+  q2:
+    text: "Tenant Isolation?"
+    options: ["Ja (Multi-Tenant)", "Nein (System)"]
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "SQL + Migration"

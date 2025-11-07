@@ -1,0 +1,12 @@
+name: "strategy-launch-planning"
+category: "STRATEGY/BUSINESS"
+status: "complete"
+version: "1.0.00"
+description: "Launch Planning"
+
+context:
+  frequency: "⭐⭐ Bei Launches"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Launch Plan"

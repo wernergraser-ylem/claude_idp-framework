@@ -1,0 +1,13 @@
+name: "deploy-production-major"
+category: "DEPLOYMENT"
+status: "complete"
+version: "1.0.00"
+description: "Production Release"
+
+context:
+  frequency: "⭐⭐ Geplant"
+  urgency: "Wichtig"
+
+auto_mode_default: "NEIN - Kritisch!"
+
+output_type: "Checklist + Command"

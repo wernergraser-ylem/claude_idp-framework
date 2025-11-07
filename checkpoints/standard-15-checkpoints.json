@@ -1,0 +1,21 @@
+{
+  "version": "1.0.00",
+  "count": 15,
+  "checkpoints": [
+    {"id": 1, "name": "struktur-check", "severity": "high"},
+    {"id": 2, "name": "dependencies-check", "severity": "medium"},
+    {"id": 3, "name": "database-check", "severity": "high"},
+    {"id": 4, "name": "file-existence-check", "severity": "medium"},
+    {"id": 5, "name": "naming-convention", "severity": "low"},
+    {"id": 6, "name": "syntax-validation", "severity": "high"},
+    {"id": 7, "name": "permission-check", "severity": "medium"},
+    {"id": 8, "name": "backup-decision", "severity": "critical"},
+    {"id": 9, "name": "test-coverage", "severity": "high"},
+    {"id": 10, "name": "rollback-plan", "severity": "high"},
+    {"id": 11, "name": "verification-check", "severity": "medium"},
+    {"id": 12, "name": "documentation-check", "severity": "low"},
+    {"id": 13, "name": "git-status", "severity": "medium"},
+    {"id": 14, "name": "notification-check", "severity": "low"},
+    {"id": 15, "name": "next-steps", "severity": "low"}
+  ]
+}

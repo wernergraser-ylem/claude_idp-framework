@@ -1,0 +1,12 @@
+name: "content-email-campaign"
+category: "CONTENT/MARKETING"
+status: "complete"
+version: "1.0.00"
+description: "Email Campaign"
+
+context:
+  frequency: "⭐⭐⭐ Regelmäßig"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Email Copy"

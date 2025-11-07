@@ -1,0 +1,12 @@
+name: "cloud-twilio-setup"
+category: "CLOUD/INTEGRATION"
+status: "complete"
+version: "1.0.00"
+description: "Twilio WhatsApp Setup"
+
+context:
+  frequency: "⭐ Initial Setup"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Config + Code"

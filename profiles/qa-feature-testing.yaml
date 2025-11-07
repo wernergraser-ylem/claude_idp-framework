@@ -1,0 +1,12 @@
+name: "qa-feature-testing"
+category: "TESTING & QA"
+status: "complete"
+version: "1.0.00"
+description: "Feature Testing"
+
+context:
+  frequency: "⭐⭐⭐⭐ Jede Feature!"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Test Report"

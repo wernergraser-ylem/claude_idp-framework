@@ -1,0 +1,44 @@
+name: "dev-feature-backend"
+category: "CODE DEVELOPMENT"
+status: "complete"
+version: "1.0.00"
+description: "Backend Feature Development"
+
+use_case: |
+  Neue Backend-Funktionalität:
+  - API-Endpoints
+  - Business-Logic
+  - DB-Queries
+  - Integrationen
+
+when_to_use:
+  - "Neue Feature im Backend"
+  - "API erweitern"
+
+context:
+  platforms: ["via"]
+  frequency: "⭐⭐⭐⭐⭐ Häufig"
+  owner: "Werner"
+
+active_checkpoints:
+  - struktur-check
+  - dependencies-check
+  - syntax-validation
+  - test-coverage
+  - security-review
+
+questions:
+  q1:
+    text: "DB-Tabelle?"
+    options: ["Neu", "Existierend", "Mehrere", "Keine"]
+  q2:
+    text: "Externe APIs?"
+    options: ["Ja", "Nein", "Vielleicht"]
+
+auto_mode_default: "GO FULL AUTO"
+
+examples:
+  - command: "IDP dev-feature-backend: Create WhatsApp message API"
+    output: "Controller + Routes + Tests"
+
+output_type: "CODE + Tests"

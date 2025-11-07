@@ -1,0 +1,39 @@
+name: "dev-feature-integration"
+category: "CODE DEVELOPMENT"
+status: "complete"
+version: "1.0.00"
+description: "External Service Integration"
+
+use_case: |
+  Externe APIs:
+  - Twilio WhatsApp
+  - HubSpot CRM
+  - Google Calendar
+  - Stripe Payments
+
+when_to_use:
+  - "Externe API integrieren"
+  - "Webhook Handler"
+
+context:
+  platforms: ["via"]
+  frequency: "⭐⭐⭐ Regelmäßig"
+  owner: "Werner"
+
+active_checkpoints:
+  - security-critical
+  - environment-variables
+  - authentication
+  - error-handling
+
+questions:
+  q1:
+    text: "Auth-Type?"
+    options: ["API Key", "OAuth 2.0", "JWT", "Basic"]
+  q2:
+    text: "Error-Handling?"
+    options: ["Retry", "Dead-Letter", "Log"]
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "CODE + Config"

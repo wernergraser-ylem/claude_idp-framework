@@ -1,0 +1,13 @@
+name: "content-landing-page"
+category: "CONTENT/MARKETING"
+status: "complete"
+version: "1.0.00"
+description: "Landing Page Copy"
+
+context:
+  frequency: "⭐⭐ Manchmal"
+  owner: "Robert"
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "Markdown"

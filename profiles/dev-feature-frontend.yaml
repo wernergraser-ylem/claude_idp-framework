@@ -1,0 +1,38 @@
+name: "dev-feature-frontend"
+category: "CODE DEVELOPMENT"
+status: "complete"
+version: "1.0.00"
+description: "Frontend Feature Development"
+
+use_case: |
+  Neue Vue.js Komponenten:
+  - UI-Komponenten
+  - Logik
+  - State-Management
+
+when_to_use:
+  - "Neue UI-Komponente"
+  - "Dashboard erweitern"
+
+context:
+  platforms: ["via"]
+  frequency: "⭐⭐⭐⭐ Häufig"
+  owner: "Liv"
+
+active_checkpoints:
+  - struktur-check
+  - styling
+  - responsive-design
+  - accessibility
+
+questions:
+  q1:
+    text: "Component-Type?"
+    options: ["Präsentation", "Container", "Wiederverwendbar"]
+  q2:
+    text: "Mobile-First?"
+    options: ["Ja", "Nein", "Beide"]
+
+auto_mode_default: "GO FULL AUTO"
+
+output_type: "VUE + CSS + Tests"
